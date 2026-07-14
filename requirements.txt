@@ -1,0 +1,9 @@
+ultralytics==8.2.103        # YOLOv8 for vehicle + plate detection
+opencv-python==4.10.0.84
+easyocr==1.7.1              # Number plate OCR
+numpy==1.26.4
+pandas==2.2.2
+Pillow==10.4.0
+scipy==1.13.1                # for centroid tracker distance calc
+filterpy==1.4.5              # optional: Kalman filter based tracking
+lap==0.4.0                   # optional: for ByteTrack style association
