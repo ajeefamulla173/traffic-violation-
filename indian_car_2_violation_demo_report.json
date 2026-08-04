@@ -1,0 +1,47 @@
+{
+  "source_image": "sample_images/indian_car_2.jpg",
+  "congestion": {
+    "level": "FREE FLOW",
+    "vehicle_count": 1,
+    "counts_by_type": {
+      "car": 1
+    },
+    "road_occupancy_pct": 32.7
+  },
+  "vehicles": [
+    {
+      "vehicle_index": 1,
+      "vehicle_type": "car",
+      "vehicle_confidence": 0.839,
+      "plate_text": "MH01AV8866",
+      "plate_format_valid": true,
+      "is_compliant": false,
+      "violations": [
+        "Registration (RC) expired on 2024-04-17",
+        "PUC certificate expired on 2025-01-10",
+        "Insurance expired on 2025-04-17",
+        "High Security Registration Plate (HSRP) not fitted"
+      ],
+      "checks": {
+        "plate_format": "VALID \u2014 Valid standard state-series format",
+        "rto_record": "FOUND \u2014 owner: Sunita Kadam, Hyundai i20 (Old Model)",
+        "registration": "EXPIRED on 2024-04-17",
+        "puc": "EXPIRED on 2025-01-10",
+        "insurance": "EXPIRED on 2025-04-17",
+        "hsrp": "NOT FITTED"
+      },
+      "owner_record": {
+        "plate_number": "MH01AV8866",
+        "owner_name": "Sunita Kadam",
+        "vehicle_model": "Hyundai i20 (Old Model)",
+        "vehicle_class": "LMV (Private Car)",
+        "owned_since": "2009-04-18",
+        "registration_valid_till": "2024-04-17",
+        "puc_valid_till": "2025-01-10",
+        "insurance_valid_till": "2025-04-17",
+        "hsrp_fitted": false,
+        "hsrp_valid_till": null
+      }
+    }
+  ]
+}

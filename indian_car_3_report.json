@@ -1,0 +1,42 @@
+{
+  "source_image": "sample_images/indian_car_3.jpg",
+  "congestion": {
+    "level": "FREE FLOW",
+    "vehicle_count": 1,
+    "counts_by_type": {
+      "car": 1
+    },
+    "road_occupancy_pct": 97.3
+  },
+  "vehicles": [
+    {
+      "vehicle_index": 1,
+      "vehicle_type": "car",
+      "vehicle_confidence": 0.608,
+      "plate_text": "KL43B2344",
+      "plate_format_valid": true,
+      "is_compliant": true,
+      "violations": [],
+      "checks": {
+        "plate_format": "VALID \u2014 Valid standard state-series format",
+        "rto_record": "FOUND \u2014 owner: Anjali Menon, Toyota Innova",
+        "registration": "VALID till 2030-06-11 (1407 days left)",
+        "puc": "VALID till 2026-11-28 (116 days left)",
+        "insurance": "VALID till 2027-02-19 (199 days left)",
+        "hsrp": "VALID till 2030-06-11 (1407 days left)"
+      },
+      "owner_record": {
+        "plate_number": "KL43B2344",
+        "owner_name": "Anjali Menon",
+        "vehicle_model": "Toyota Innova",
+        "vehicle_class": "LMV (Private Car)",
+        "owned_since": "2015-06-12",
+        "registration_valid_till": "2030-06-11",
+        "puc_valid_till": "2026-11-28",
+        "insurance_valid_till": "2027-02-19",
+        "hsrp_fitted": true,
+        "hsrp_valid_till": "2030-06-11"
+      }
+    }
+  ]
+}

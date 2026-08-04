@@ -1,0 +1,115 @@
+{
+  "_readme": "SIMULATED DATA ONLY. This mimics the structure of a real RTO/VAHAN record for demo purposes. No real government database was accessed. Real deployment would call the official VAHAN e-Governance API under RTO authorization.",
+  "records": {
+    "HR26DK8337": {
+      "owner_name": "Rohan Malhotra",
+      "vehicle_model": "Maruti Suzuki Baleno",
+      "vehicle_class": "LMV (Private Car)",
+      "owned_since": "2022-03-14",
+      "registration_valid_till": "2037-03-13",
+      "puc_valid_till": "2026-11-20",
+      "insurance_valid_till": "2027-01-05",
+      "hsrp_fitted": true,
+      "hsrp_valid_till": "2037-03-13"
+    },
+    "MH14TC206AN": {
+      "owner_name": "Government of Maharashtra - Pune RTO",
+      "vehicle_model": "Tata Nexon (Govt. Fleet)",
+      "vehicle_class": "LMV (Government)",
+      "owned_since": "2021-07-01",
+      "registration_valid_till": "2036-06-30",
+      "puc_valid_till": "2026-05-01",
+      "insurance_valid_till": "2026-12-31",
+      "hsrp_fitted": true,
+      "hsrp_valid_till": "2036-06-30"
+    },
+    "01CC1A0001": {
+      "owner_name": "Diplomatic Mission (CC series)",
+      "vehicle_model": "Toyota Camry",
+      "vehicle_class": "Diplomatic Corps",
+      "owned_since": "2023-01-10",
+      "registration_valid_till": "2028-01-09",
+      "puc_valid_till": "2026-09-15",
+      "insurance_valid_till": "2026-06-30",
+      "hsrp_fitted": true,
+      "hsrp_valid_till": "2028-01-09"
+    },
+    "DL1N4268": {
+      "owner_name": "Aditya Verma",
+      "vehicle_model": "BMW 320d",
+      "vehicle_class": "LMV (Private Car)",
+      "owned_since": "2019-09-22",
+      "registration_valid_till": "2034-09-21",
+      "puc_valid_till": "2026-08-25",
+      "insurance_valid_till": "2027-02-14",
+      "hsrp_fitted": false,
+      "hsrp_valid_till": null
+    },
+    "MH01AV8866": {
+      "owner_name": "Sunita Kadam",
+      "vehicle_model": "Hyundai i20 (Old Model)",
+      "vehicle_class": "LMV (Private Car)",
+      "owned_since": "2009-04-18",
+      "registration_valid_till": "2024-04-17",
+      "puc_valid_till": "2025-01-10",
+      "insurance_valid_till": "2025-04-17",
+      "hsrp_fitted": false,
+      "hsrp_valid_till": null
+    },
+    "KA25MN1234": {
+      "owner_name": "Priya Shenoy",
+      "vehicle_model": "Honda Activa 6G",
+      "vehicle_class": "Two-Wheeler",
+      "owned_since": "2024-06-01",
+      "registration_valid_till": "2039-05-31",
+      "puc_valid_till": "2026-10-05",
+      "insurance_valid_till": "2026-09-01",
+      "hsrp_fitted": true,
+      "hsrp_valid_till": "2039-05-31"
+    },
+    "DL3CAY9324": {
+      "owner_name": "Karan Bhatia",
+      "vehicle_model": "BMW M3 (E92)",
+      "vehicle_class": "LMV (Private Car)",
+      "owned_since": "2020-11-05",
+      "registration_valid_till": "2035-11-04",
+      "puc_valid_till": "2027-01-15",
+      "insurance_valid_till": "2026-12-20",
+      "hsrp_fitted": true,
+      "hsrp_valid_till": "2035-11-04"
+    },
+    "MP09CP9052": {
+      "owner_name": "Deepak Nair",
+      "vehicle_model": "Mahindra Scorpio VLX",
+      "vehicle_class": "LMV (Private Car)",
+      "owned_since": "2018-08-19",
+      "registration_valid_till": "2033-08-18",
+      "puc_valid_till": "2026-10-30",
+      "insurance_valid_till": "2027-03-11",
+      "hsrp_fitted": true,
+      "hsrp_valid_till": "2033-08-18"
+    },
+    "KL43B2344": {
+      "owner_name": "Anjali Menon",
+      "vehicle_model": "Toyota Innova",
+      "vehicle_class": "LMV (Private Car)",
+      "owned_since": "2015-06-12",
+      "registration_valid_till": "2030-06-11",
+      "puc_valid_till": "2026-11-28",
+      "insurance_valid_till": "2027-02-19",
+      "hsrp_fitted": true,
+      "hsrp_valid_till": "2030-06-11"
+    },
+    "GJ01KL9988": {
+      "owner_name": "Fleet Logistics Pvt Ltd",
+      "vehicle_model": "Ashok Leyland Truck",
+      "vehicle_class": "HMV (Commercial Goods)",
+      "owned_since": "2017-02-11",
+      "registration_valid_till": "2032-02-10",
+      "puc_valid_till": "2026-03-01",
+      "insurance_valid_till": "2026-02-28",
+      "hsrp_fitted": true,
+      "hsrp_valid_till": "2032-02-10"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "source_image": "sample_images/traffic_scene_1.jpg",
+  "congestion": {
+    "level": "FREE FLOW",
+    "vehicle_count": 3,
+    "counts_by_type": {
+      "car": 3
+    },
+    "road_occupancy_pct": 53.1
+  },
+  "vehicles": [
+    {
+      "vehicle_index": 1,
+      "vehicle_type": "car",
+      "vehicle_confidence": 0.921,
+      "plate_text": "GS084V",
+      "plate_format_valid": false,
+      "is_compliant": false,
+      "violations": [
+        "Non-standard / illegal number plate format",
+        "Plate not found in RTO database (possible fake/cloned plate)"
+      ],
+      "checks": {
+        "plate_format": "INVALID \u2014 Does not match standard Indian plate format (SS DD LL DDDD)",
+        "rto_record": "NOT FOUND \u2014 plate not present in registry"
+      },
+      "owner_record": null
+    },
+    {
+      "vehicle_index": 2,
+      "vehicle_type": "car",
+      "vehicle_confidence": 0.841,
+      "plate_text": "ON",
+      "plate_format_valid": false,
+      "is_compliant": false,
+      "violations": [
+        "Non-standard / illegal number plate format",
+        "Plate not found in RTO database (possible fake/cloned plate)"
+      ],
+      "checks": {
+        "plate_format": "INVALID \u2014 Does not match standard Indian plate format (SS DD LL DDDD)",
+        "rto_record": "NOT FOUND \u2014 plate not present in registry"
+      },
+      "owner_record": null
+    },
+    {
+      "vehicle_index": 3,
+      "vehicle_type": "car",
+      "vehicle_confidence": 0.669,
+      "plate_text": "UNREADABLE",
+      "plate_format_valid": false,
+      "is_compliant": false,
+      "violations": [
+        "Non-standard / illegal number plate format",
+        "Plate not found in RTO database (possible fake/cloned plate)"
+      ],
+      "checks": {
+        "plate_format": "INVALID \u2014 No text recognized on plate",
+        "rto_record": "NOT FOUND \u2014 plate not present in registry"
+      },
+      "owner_record": null
+    }
+  ]
+}

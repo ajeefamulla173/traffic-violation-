@@ -1,0 +1,42 @@
+{
+  "source_image": "sample_images/indian_car_2.jpg",
+  "congestion": {
+    "level": "FREE FLOW",
+    "vehicle_count": 1,
+    "counts_by_type": {
+      "car": 1
+    },
+    "road_occupancy_pct": 32.7
+  },
+  "vehicles": [
+    {
+      "vehicle_index": 1,
+      "vehicle_type": "car",
+      "vehicle_confidence": 0.839,
+      "plate_text": "MP09CP9052",
+      "plate_format_valid": true,
+      "is_compliant": true,
+      "violations": [],
+      "checks": {
+        "plate_format": "VALID \u2014 Valid standard state-series format",
+        "rto_record": "FOUND \u2014 owner: Deepak Nair, Mahindra Scorpio VLX",
+        "registration": "VALID till 2033-08-18 (2571 days left)",
+        "puc": "VALID till 2026-10-30 (87 days left)",
+        "insurance": "VALID till 2027-03-11 (219 days left)",
+        "hsrp": "VALID till 2033-08-18 (2571 days left)"
+      },
+      "owner_record": {
+        "plate_number": "MP09CP9052",
+        "owner_name": "Deepak Nair",
+        "vehicle_model": "Mahindra Scorpio VLX",
+        "vehicle_class": "LMV (Private Car)",
+        "owned_since": "2018-08-19",
+        "registration_valid_till": "2033-08-18",
+        "puc_valid_till": "2026-10-30",
+        "insurance_valid_till": "2027-03-11",
+        "hsrp_fitted": true,
+        "hsrp_valid_till": "2033-08-18"
+      }
+    }
+  ]
+}
